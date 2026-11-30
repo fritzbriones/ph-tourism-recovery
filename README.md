@@ -1,5 +1,7 @@
 # Has Philippine Tourism Recovered?
 
+> 📝 **[Read the one-page decision memo](DECISION_MEMO.md)**: the recommendation, expected impact, risks and next step for decision-makers.
+
 **Live dashboard:** https://fritzbriones.github.io/ph-tourism-recovery/
 
 Monthly international visitor arrivals to the Philippines fell from hundreds of thousands a month to almost zero when the borders closed in 2020, and the country reopened to tourists on 10 February 2022. This project asks two questions:
